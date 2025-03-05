@@ -43,7 +43,7 @@ Urgent info that needs immediate user attention to avoid problems.
 > [!CAUTION]
 Advises about risks or negative outcomes of certain actions.
 
-其他
+## 其他
 
 由于[primer.style](https://primer.style/css)没有对alerts标签进行颜色处理，所以在Gmeek的v2.19版本添加了颜色的支持，效果还是不错的，同时切换亮暗主题也有对应的变化。
 
