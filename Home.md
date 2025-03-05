@@ -1,3 +1,6 @@
+# Gmeek快速上手
+https://blog.meekdai.com/post/Gmeek-kuai-su-shang-shou.html
+
 # 强调关键信息使用
 Github的语法里面有5中警报强调信息，分别是NOTE TIP IMPORTANT WARNING CAUTION 。在写文章的时候，适当使用可以提高文章的可读性，并且颜色也更加丰富。下面就简单描述一下使用方式，以及效果如何。
 
